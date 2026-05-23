@@ -153,7 +153,6 @@ microsoft-stock-market-analysis/
 ├── Microsoft_Stock_Project_Presentation.pdf
 ├── MSFT_Stock_Data.csv
 ├── README.md
-└── images/
 ```
 
 
